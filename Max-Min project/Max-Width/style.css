@@ -1,0 +1,247 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #51413d;
+}
+
+.main {
+    max-width: 1150px;
+    margin: auto;
+    background-color: #f1d4c5;
+}
+
+header {
+    width: 100%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 45px;
+    background-color: #f1d4c5;
+}
+
+.logo h2 {
+    color: #382722;
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #35251f;
+    font-size: 13px;
+}
+
+.hero {
+    height: 390px;
+    width: 100%;
+    background-image: url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.hero-text {
+    color: white;
+}
+
+.hero-text p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #f1c4a6;
+}
+
+button {
+    border: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    background-color: #4a3028;
+    color: white;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.categories {
+    padding: 45px 35px;
+    text-align: center;
+}
+
+.categories h2,
+.drinks h2,
+.blogs h2 {
+    font-size: 25px;
+    color: #382722;
+}
+
+.categories > p,
+.drinks > p,
+.blogs > p {
+    font-size: 13px;
+    color: #59433b;
+    margin-bottom: 25px;
+}
+
+.category-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+}
+
+.category {
+    width: 32%;
+    background-color: #d7b6a5;
+    border-radius: 18px;
+    padding: 10px;
+}
+
+.category img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.category h3 {
+    color: #392820;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.category p {
+    font-size: 12px;
+    margin: 8px;
+}
+
+.drinks {
+    text-align: center;
+    padding: 35px;
+}
+
+.drink-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+}
+
+.drink {
+    width: 30%;
+    padding: 15px;
+    background-color: #d9b9a9;
+    border-radius: 20px;
+}
+
+.drink img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.drink h3 {
+    font-size: 15px;
+    margin-top: 10px;
+    color: #392820;
+}
+
+.drink p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.drink button {
+    font-size: 11px;
+    padding: 8px 20px;
+}
+
+.blogs {
+    padding: 40px 35px;
+    text-align: center;
+}
+
+.blog-container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.blog {
+    width: 33%;
+    background-color: #d8b9a9;
+    padding: 12px;
+    border-radius: 18px;
+    text-align: left;
+}
+
+.blog img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.blog h3 {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #382722;
+}
+
+.blog p {
+    font-size: 11px;
+    margin-top: 8px;
+    color: #55423b;
+}
+
+.blog a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #57382e;
+    font-size: 12px;
+}
+
+footer {
+    background-color: #211f1e;
+    color: white;
+    padding: 35px 45px 15px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-container h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.footer-container p {
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #c9bdb7;
+}
+
+.copyright {
+    border-top: 1px solid #777;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 11px;
+}
